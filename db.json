@@ -1,0 +1,68 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "ملت عشق",
+      "author": "الیف شافاک",
+      "price": 320000,
+      "category": "رمان",
+      "image": "https://covers.openlibrary.org/b/isbn/9780241972939-L.jpg"
+    },
+    {
+      "id": 2,
+      "title": "کتابخانه نیمه‌شب",
+      "author": "مت هیگ",
+      "price": 290000,
+      "category": "رمان",
+      "image": "https://covers.openlibrary.org/b/isbn/9780525559474-L.jpg"
+    },
+    {
+      "id": 3,
+      "title": "عادت‌های اتمی",
+      "author": "جیمز کلیر",
+      "price": 380000,
+      "category": "توسعه فردی",
+      "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+    },
+    {
+      "id": 4,
+      "title": "کیمیاگر",
+      "author": "پائولو کوئیلو",
+      "price": 250000,
+      "category": "رمان",
+      "image": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg"
+    },
+    {
+      "id": 5,
+      "title": "روان‌شناسی پول",
+      "author": "مورگان هاوزل",
+      "price": 340000,
+      "category": "روان‌شناسی",
+      "image": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
+    },
+    {
+      "id": 6,
+      "title": "شازده کوچولو",
+      "author": "آنتوان دو سنت اگزوپری",
+      "price": 180000,
+      "category": "کلاسیک",
+      "image": "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg"
+    },
+    {
+      "id": 7,
+      "title": "مردی به نام اوه",
+      "author": "فردریک بکمن",
+      "price": 270000,
+      "category": "رمان",
+      "image": "https://covers.openlibrary.org/b/isbn/9781476738024-L.jpg"
+    },
+    {
+      "id": 8,
+      "title": "انسان در جستجوی معنا",
+      "author": "ویکتور فرانکل",
+      "price": 310000,
+      "category": "روان‌شناسی",
+      "image": "https://covers.openlibrary.org/b/isbn/9780807014271-L.jpg"
+    }
+  ]
+}

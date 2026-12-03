@@ -1,0 +1,384 @@
+/* تنظیمات اولیه صفحه */
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: #333;
+    line-height: 1.8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* سربرگ */
+
+.header {
+    background-color: #273c75;
+    color: white;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+.cart-info {
+    background-color: #192a56;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+
+/* معرفی فروشگاه */
+
+.intro {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.intro h2 {
+    font-size: 50px;
+    color: #273c75;
+    margin-bottom: 10px;
+}
+
+.intro p{
+    font-size: 20px;
+}
+
+/* بخش جستجو و فیلتر */
+
+.filters {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #1b2a55;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+.filter-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-options select {
+    flex: 1;
+    min-width: 150px;
+}
+
+button {
+    border: none;
+    border-radius: 7px;
+    padding: 10px 15px;
+    background-color: #273c75;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #121e3e;
+}
+
+button:focus-visible {
+    outline: 3px solid #fbc531;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+.results-count {
+    margin-top: 12px;
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* بخش کتاب ها */
+
+.books-section {
+    margin-bottom: 40px;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.book-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.book-info {
+    padding: 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #273c75;
+}
+
+.book-info p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.book-price {
+    font-weight: bold;
+    color: #1c1c7a !important;
+    font-size: 15px !important;
+    margin-top: auto;
+}
+
+.add-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/* پیام های وضعیت */
+
+.status-message {
+    text-align: center;
+    padding: 25px;
+    margin: 15px 0;
+    background-color: white;
+    border-radius: 8px;
+    color: #555;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* سبد خرید */
+
+.cart-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.cart-header h2 {
+    color: #273c75;
+    font-size: 20px;
+}
+
+.danger-button {
+    background-color: #df0000;
+}
+
+.danger-button:hover {
+    background-color: #96240a;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    font-size: 13px;
+    color: #666;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    padding: 5px 12px;
+}
+
+.remove-button {
+    background-color: #e84118;
+    padding: 6px 10px;
+}
+
+.cart-summary {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #eee;
+    font-size: 16px;
+}
+
+.cart-summary p {
+    margin: 8px 0;
+}
+
+.cart-summary strong {
+    color: #44bd32;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+
+/* پیام Toast */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    background-color: #273c75;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* طراحی واکنش گرا */
+
+@media (max-width: 900px) {
+
+    .books-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .books-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .filter-options {
+        flex-direction: column;
+    }
+
+    .filter-options select {
+        width: 100%;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .cart-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

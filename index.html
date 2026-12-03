@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه آنلاین کتاب</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- سربرگ سایت -->
+    <header class="header">
+        <div class="container header-content">
+
+            <h1>کتاب‌فروشی آنلاین</h1>
+
+            <div class="cart-info">
+                <span>سبد خرید:</span>
+                <span id="cart-count">۰</span>
+                <span>کتاب</span>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- بخش معرفی -->
+        <section class="intro">
+            <h2>به فروشگاه کتاب خوش آمدید</h2>
+            <p>کتاب مورد علاقه خود را پیدا کنید و سفارش دهید.</p>
+        </section>
+
+
+        <!-- بخش جستجو و فیلتر -->
+        <section class="filters">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="نام کتاب مورد نظر را وارد کنید..."
+                    aria-label="جستجوی کتاب"
+                >
+
+                <button id="clear-search" type="button">
+                    پاک کردن
+                </button>
+            </div>
+
+            <div class="filter-options">
+
+                <select id="category-filter" aria-label="فیلتر دسته بندی">
+                    <option value="all">همه دسته‌ها</option>
+                </select>
+
+                <select id="sort-filter" aria-label="مرتب سازی">
+                    <option value="default">ترتیب پیش‌فرض</option>
+                    <option value="low">قیمت از کم به زیاد</option>
+                    <option value="high">قیمت از زیاد به کم</option>
+                    <option value="name">مرتب‌سازی بر اساس نام</option>
+                </select>
+
+                <button id="reset-filters" type="button">
+                    حذف فیلترها
+                </button>
+
+            </div>
+
+            <p id="results-count" class="results-count"></p>
+
+        </section>
+
+
+        <!-- پیام وضعیت و بارگذاری -->
+        <section id="loading" class="status-message">
+            در حال دریافت اطلاعات کتاب‌ها...
+        </section>
+
+        <section id="error-message" class="status-message hidden">
+
+            <p>دریافت اطلاعات با مشکل مواجه شد.</p>
+
+            <button id="retry-button" type="button">
+                تلاش مجدد
+            </button>
+
+        </section>
+
+
+        <!-- فهرست کتاب ها -->
+        <section class="books-section">
+
+            <div id="books-container" class="books-grid">
+            </div>
+
+            <p id="empty-message" class="status-message hidden">
+                کتابی پیدا نشد.
+            </p>
+
+        </section>
+
+
+        <!-- سبد خرید -->
+        <section class="cart-section">
+
+            <div class="cart-header">
+
+                <h2>🛒 سبد خرید شما</h2>
+
+                <button id="clear-cart" class="danger-button" type="button">
+                    خالی کردن سبد خرید
+                </button>
+
+            </div>
+
+            <div id="cart-items">
+                <p class="empty-cart">سبد خرید شما خالی است.</p>
+            </div>
+
+            <div class="cart-summary">
+
+                <p>
+                    تعداد کل کتاب‌ها:
+                    <strong id="total-count">۰</strong>
+                </p>
+
+                <p>
+                    مبلغ نهایی:
+                    <strong id="total-price">۰ تومان</strong>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- پیام کوتاه عملیات -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+
+    <!-- فایل جاوا اسکریپت -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
